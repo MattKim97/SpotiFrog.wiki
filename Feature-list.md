@@ -1,5 +1,3 @@
-## Feature List
-
 ### 1. Login/Logout/Demo
 
 * Visitors can sign-up as a user
