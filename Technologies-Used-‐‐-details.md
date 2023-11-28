@@ -1,6 +1,6 @@
 # Backend
 
-*  Python
+*  <i class="fa-brands fa-python"></i> Python
 *  SQL
 *  SQLAlchemy
 *  Alembic
