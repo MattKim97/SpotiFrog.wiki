@@ -1,7 +1,7 @@
 ### Sign-up
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-* When I'm on the `/signup` page:
+* When I'm on the sign-up form:
 * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
 * I would like the website to log me in upon successful completion of the sign-up form; so I may seamlessly access the site's functionality
 * When I enter invalid data on the sign-up form:
@@ -12,17 +12,17 @@
 ### Log in
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-* When I'm on the `/login` page:
+* When I'm on the log-in form:
 * I would like to be able to enter my email and password on a clearly laid out form.
 * I would like the website to log me in upon successful completion of the log-in form; so I may seamlessly access the site's functionality
 * When I enter invalid data on the log-in form:
-* I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+* I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
 * So that I can try again without needing to refill forms I entered valid data into.
 
 ### Demo User
 
-* As an unregistered and unauthorized user, I would like an easy-to-find and clear button on the `/login` page to allow me to visit the site as a guest without needing to sign up or have an official login.
-* When I'm on the `/login` page:
+* As an unregistered and unauthorized user, I would like an easy-to-find and clear button on the log-in form to allow me to visit the site as a guest without needing to sign up or have an official login.
+* When I'm on the log-in form:
 * I can click on a Demo User button to log me in and allow me access as a normal user.
 * So I may test the site's features and functionality without needing to stop and enter credentials.
 
@@ -37,7 +37,7 @@
 
 * As a unlogged-in visitor, I should also be able to view a list of all Songs available on the platform, so I can discover new music
 * As a logged-in user I want to upload Songs that I created, to share my music with the community
-* As a logged-in user I want to be able to update the details of the Songs I have created and uploaded (name, lyrics)
+* As a logged-in user I want to be able to update the details of the Songs I have created and uploaded (name, lyrics, the album it belongs to)
 * As a logged-in user I want the ability to delete the songs that I own, if I no longer wish to have them on the platform
 
 ### Likes
