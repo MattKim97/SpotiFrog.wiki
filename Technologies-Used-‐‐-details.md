@@ -20,7 +20,7 @@
     - Components:
     - Packages:
 *  Redux
-*  JavaScript
+*  <i class="fa-brands fa-square-js"></i> JavaScript
 *  CSS
 *  HTML
 *  Icons
