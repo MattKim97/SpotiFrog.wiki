@@ -29,5 +29,5 @@
 
 # Tools
 
-* VS COde
+* VS Code
 * GitHub and Git
