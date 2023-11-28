@@ -30,5 +30,5 @@
 # Tools
 
 * VS Code
-* ![](https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png)# GitHub and Git
+* GitHub and Git
 * Render
