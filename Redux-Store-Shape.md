@@ -1,3 +1,4 @@
+```js
 store = {
 
  session:
@@ -70,3 +71,4 @@ store = {
     inner: null
   }
 }
+```
