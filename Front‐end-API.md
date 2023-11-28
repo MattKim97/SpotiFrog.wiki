@@ -12,7 +12,7 @@
             "/playlists/:playlistId" <PlayListDetails />
             "/playlists/:playlistId/edit" <PlaylistUpdateForm />
             "/search" <Search />
-            "/songs"> <Songs />
+            "/songs" <Songs />
             "/songs/new" <SongForm />
             "/songs/:songId" <SongDetails />
             "/songs/:songId/edit" <SongUpdateForm />
