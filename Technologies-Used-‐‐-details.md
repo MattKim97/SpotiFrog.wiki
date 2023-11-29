@@ -12,9 +12,7 @@
 *  Docker
 
 
-# Fontend
-
-### Front-end
+# Frontend
 
 *  React
     - Components:
